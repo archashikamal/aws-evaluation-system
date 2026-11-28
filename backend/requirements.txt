@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-dotenv
+boto3
+mangum
+python-multipart
+pypdf
+python-docx

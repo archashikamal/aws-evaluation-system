@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Smooth scrolling for the "How it works" anchor link */
+html {
+  scroll-behavior: smooth;
+}
